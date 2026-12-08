@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "openpyxl": "3.1.5",
+  "PyMuPDF": "1.26.6",
+  "Pillow": "13.0.0",
+  "shapely": "2.2.0",
+  "pyproj": "3.8.0",
+  "R": {
+    "engine": "R compiled to WebAssembly via WebR",
+    "webr": "0.6.1",
+    "R": "R version 4.6.0 (2026-04-24)",
+    "script": "code/plot_report_figures.R",
+    "status": "executed"
+  }
+}

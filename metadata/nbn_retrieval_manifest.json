@@ -1,0 +1,213 @@
+{
+  "retrieved_at_utc": "2026-12-04T16:25:32.557124+00:00",
+  "endpoint": "https://records-ws.nbnatlas.org/occurrences/search",
+  "parameters": {
+    "q": "*:*",
+    "lat": 55.702,
+    "lon": -5.282,
+    "radius": 2,
+    "pageSize": 1000,
+    "sort": "id",
+    "dir": "asc",
+    "facets": ""
+  },
+  "total_records": 17134,
+  "distinct_uuids": 17134,
+  "pages": [
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1500_1992_0000.json",
+      "start": 0,
+      "year_min": 1500,
+      "year_max": 1992,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=year%3A%5B1500+TO+1992%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1500_1992_1000.json",
+      "start": 1000,
+      "year_min": 1500,
+      "year_max": 1992,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=1000&fq=year%3A%5B1500+TO+1992%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1500_1992_2000.json",
+      "start": 2000,
+      "year_min": 1500,
+      "year_max": 1992,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=2000&fq=year%3A%5B1500+TO+1992%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1500_1992_3000.json",
+      "start": 3000,
+      "year_min": 1500,
+      "year_max": 1992,
+      "rows": 310,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=3000&fq=year%3A%5B1500+TO+1992%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1993_2008_0000.json",
+      "start": 0,
+      "year_min": 1993,
+      "year_max": 2008,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=year%3A%5B1993+TO+2008%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1993_2008_1000.json",
+      "start": 1000,
+      "year_min": 1993,
+      "year_max": 2008,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=1000&fq=year%3A%5B1993+TO+2008%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1993_2008_2000.json",
+      "start": 2000,
+      "year_min": 1993,
+      "year_max": 2008,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=2000&fq=year%3A%5B1993+TO+2008%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_1993_2008_3000.json",
+      "start": 3000,
+      "year_min": 1993,
+      "year_max": 2008,
+      "rows": 605,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=3000&fq=year%3A%5B1993+TO+2008%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2009_2013_0000.json",
+      "start": 0,
+      "year_min": 2009,
+      "year_max": 2013,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=year%3A%5B2009+TO+2013%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2009_2013_1000.json",
+      "start": 1000,
+      "year_min": 2009,
+      "year_max": 2013,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=1000&fq=year%3A%5B2009+TO+2013%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2009_2013_2000.json",
+      "start": 2000,
+      "year_min": 2009,
+      "year_max": 2013,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=2000&fq=year%3A%5B2009+TO+2013%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2009_2013_3000.json",
+      "start": 3000,
+      "year_min": 2009,
+      "year_max": 2013,
+      "rows": 487,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=3000&fq=year%3A%5B2009+TO+2013%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2014_2019_0000.json",
+      "start": 0,
+      "year_min": 2014,
+      "year_max": 2019,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=year%3A%5B2014+TO+2019%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2014_2019_1000.json",
+      "start": 1000,
+      "year_min": 2014,
+      "year_max": 2019,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=1000&fq=year%3A%5B2014+TO+2019%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2014_2019_2000.json",
+      "start": 2000,
+      "year_min": 2014,
+      "year_max": 2019,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=2000&fq=year%3A%5B2014+TO+2019%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2014_2019_3000.json",
+      "start": 3000,
+      "year_min": 2014,
+      "year_max": 2019,
+      "rows": 860,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=3000&fq=year%3A%5B2014+TO+2019%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2020_2026_0000.json",
+      "start": 0,
+      "year_min": 2020,
+      "year_max": 2026,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=year%3A%5B2020+TO+2026%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2020_2026_1000.json",
+      "start": 1000,
+      "year_min": 2020,
+      "year_max": 2026,
+      "rows": 1000,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=1000&fq=year%3A%5B2020+TO+2026%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_2020_2026_2000.json",
+      "start": 2000,
+      "year_min": 2020,
+      "year_max": 2026,
+      "rows": 870,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=2000&fq=year%3A%5B2020+TO+2026%5D"
+    },
+    {
+      "file": "raw/deskstudy/nbn_sorted_pages/years_None_None_0000.json",
+      "start": 0,
+      "year_min": null,
+      "year_max": null,
+      "rows": 2,
+      "query_url": "https://records-ws.nbnatlas.org/occurrences/search?q=%2A%3A%2A&lat=55.702&lon=-5.282&radius=2&pageSize=1000&sort=id&dir=asc&facets=&start=0&fq=-year%3A%5B%2A+TO+%2A%5D"
+    }
+  ],
+  "year_strata": [
+    [
+      1500,
+      1992,
+      3310
+    ],
+    [
+      1993,
+      2008,
+      3605
+    ],
+    [
+      2009,
+      2013,
+      3487
+    ],
+    [
+      2014,
+      2019,
+      3860
+    ],
+    [
+      2020,
+      2026,
+      2870
+    ],
+    [
+      null,
+      null,
+      2
+    ]
+  ],
+  "scope": "2 km centre-based background search; local parcel comparison only",
+  "disclosure": "Only authorised centre and radius sent; no KML uploaded",
+  "interpretation": "Occurrence counts are records, not independent animals or sampling effort"
+}

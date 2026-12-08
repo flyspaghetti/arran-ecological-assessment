@@ -1,0 +1,3 @@
+﻿site,parcel_valid,reference_valid,parcel_area_m2,reference_intersection_m2,parcel_area_ha,intersection_ha,overlap_percent,reference_name,site_code
+North,True,True,749660.2649001143,0.0,74.96602649001143,0.0,0.0,Arran Northern Mountains,90
+South,True,True,696804.9013720122,639475.7488320535,69.68049013720122,63.94757488320535,91.77256755412063,Arran Northern Mountains,90

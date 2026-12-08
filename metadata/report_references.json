@@ -1,0 +1,226 @@
+[
+  {
+    "key": "field",
+    "author": "Arran field-course survey teams",
+    "year": "2026a",
+    "title": "Lochranza ecological survey workbooks, September 2026",
+    "details": "Unpublished class dataset. Verified source snapshots and derived records documented in the supporting analysis.",
+    "url": ""
+  },
+  {
+    "key": "methods",
+    "author": "Arran field-course survey teams",
+    "year": "2026b",
+    "title": "Arran Biodiversity Field Survey Methods",
+    "details": "Version 4, 24 November. Unpublished methods compilation, supplemented by Bo Xiao's field account of 6 December 2026.",
+    "url": ""
+  },
+  {
+    "key": "bto1",
+    "author": "British Trust for Ornithology (BTO)",
+    "year": "n.d.a",
+    "title": "Meadow Pipit: Anthus pratensis",
+    "details": "BirdFacts. Accessed 6 December 2026.",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit"
+  },
+  {
+    "key": "bto2",
+    "author": "British Trust for Ornithology (BTO)",
+    "year": "n.d.b",
+    "title": "Treecreeper: Certhia familiaris",
+    "details": "BirdFacts. Accessed 6 December 2026.",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/treecreeper"
+  },
+  {
+    "key": "bto3",
+    "author": "British Trust for Ornithology (BTO)",
+    "year": "n.d.c",
+    "title": "Grey Wagtail: Motacilla cinerea",
+    "details": "BirdFacts. Accessed 7 December 2026.",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/grey-wagtail"
+  },
+  {
+    "key": "cieem",
+    "author": "Chartered Institute of Ecology and Environmental Management (CIEEM)",
+    "year": "2018",
+    "title": "Guidelines for ecological impact assessment in the UK and Ireland: terrestrial, freshwater, coastal and marine",
+    "details": "Version 1.3, updated September 2024. Winchester: CIEEM.",
+    "url": "https://cieem.net/wp-content/uploads/2018/08/EcIA-Guidelines-v1.3-Sept-2024.pdf"
+  },
+  {
+    "key": "clements",
+    "author": "Clements, V.",
+    "year": "2016",
+    "title": "Arran Deer Management Plan 2016–2025: Background Information",
+    "details": "August 2016 draft. Arran Deer Management Group, p. 30.",
+    "url": "https://arrandmg.deer-management.co.uk/wp-content/uploads/2016/08/Arran-DMP-Background-Information.pdf"
+  },
+  {
+    "key": "cook",
+    "author": "Cook, P.M., Tordoff, G.M., Davis, A.M. et al.",
+    "year": "2025",
+    "title": "Traits data for the butterflies and macro-moths of Great Britain and Ireland, 2024",
+    "details": "NERC EDS Environmental Information Data Centre. Dataset.",
+    "url": "https://doi.org/10.5285/dbc7cc17-cbbd-49dd-bab4-8e8855768d66"
+  },
+  {
+    "key": "gullett",
+    "author": "Gullett, P.R., Leslie, C., Mason, R. et al.",
+    "year": "2023",
+    "title": "Woodland expansion in the presence of deer: 30 years of evidence from the Cairngorms Connect landscape restoration partnership",
+    "details": "Journal of Applied Ecology, 60, pp. 2298–2308.",
+    "url": "https://doi.org/10.1111/1365-2664.14501"
+  },
+  {
+    "key": "jncc",
+    "author": "Joint Nature Conservation Committee (JNCC)",
+    "year": "2010",
+    "title": "Handbook for Phase 1 habitat survey: a technique for environmental audit",
+    "details": "2010 reprint, minor corrections 2016. Peterborough: JNCC.",
+    "url": "https://data.jncc.gov.uk/data/9578d07b-e018-4c66-9c1b-47110f14df2a/handbook-phase-1-habitat-survey-revised-2016.pdf"
+  },
+  {
+    "key": "kahl",
+    "author": "Kahl, S., Wood, C.M., Eibl, M. and Klinck, H.",
+    "year": "2021",
+    "title": "BirdNET: a deep learning solution for avian diversity monitoring",
+    "details": "Ecological Informatics, 61, 101236.",
+    "url": "https://doi.org/10.1016/j.ecoinf.2021.101236"
+  },
+  {
+    "key": "kimber",
+    "author": "Kimber, I.",
+    "year": "n.d.",
+    "title": "Small Wainscot: Denticucullus pygmina",
+    "details": "UKMoths species account. Accessed 6 December 2026.",
+    "url": "https://www.ukmoths.org.uk/species/denticucullus-pygmina/"
+  },
+  {
+    "key": "macaodha",
+    "author": "Mac Aodha, O., Martínez Balvanera, S., Damstra, E. et al.",
+    "year": "2022",
+    "title": "Towards a general approach for bat echolocation detection and classification",
+    "details": "bioRxiv, 2022.12.14.520490, version 1. Preprint. Course implementation documented separately in the field protocol.",
+    "url": "https://doi.org/10.1101/2022.12.14.520490"
+  },
+  {
+    "key": "maclean",
+    "author": "Maclean, J.E., Genney, D., Hall, J. et al.",
+    "year": "2019",
+    "title": "The effect of clearing invasive Rhododendron ponticum on the native plant community of Atlantic oak woodland",
+    "details": "Scottish Natural Heritage Research Report 1157. Inverness: Scottish Natural Heritage.",
+    "url": "https://www.nature.scot/doc/naturescot-research-report-1157-effect-clearing-invasive-rhododendron-ponticum-native-plant"
+  },
+  {
+    "key": "malm",
+    "author": "Malm, L.E., Pearce-Higgins, J.W., Littlewood, N.A. et al.",
+    "year": "2020",
+    "title": "Livestock grazing impacts components of the breeding productivity of a common upland insectivorous passerine: results from a long-term experiment",
+    "details": "Journal of Applied Ecology, 57, pp. 1514–1523.",
+    "url": "https://doi.org/10.1111/1365-2664.13647"
+  },
+  {
+    "key": "awi",
+    "author": "NatureScot",
+    "year": "n.d.a",
+    "title": "Ancient Woodland Inventory",
+    "details": "Vector dataset. Local snapshot retrieved 4 December 2026; metadata and credits retained.",
+    "url": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Ancient_Woodland_Inventory/FeatureServer/0"
+  },
+  {
+    "key": "sssigis",
+    "author": "NatureScot",
+    "year": "n.d.b",
+    "title": "Sites of Special Scientific Interest",
+    "details": "Vector dataset, Arran Northern Mountains, site code 90. Local snapshot retrieved 4 December 2026.",
+    "url": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0"
+  },
+  {
+    "key": "spagis",
+    "author": "NatureScot",
+    "year": "n.d.c",
+    "title": "Special Protection Areas",
+    "details": "Vector dataset, Arran Moors. Local snapshot retrieved 4 December 2026.",
+    "url": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0"
+  },
+  {
+    "key": "woodcondition",
+    "author": "NatureScot",
+    "year": "n.d.d",
+    "title": "Woodland condition",
+    "details": "Management guidance. Accessed 7 December 2026.",
+    "url": "https://www.nature.scot/professional-advice/land-and-sea-management/managing-land/forests-and-woodlands/woodland-condition"
+  },
+  {
+    "key": "nbn",
+    "author": "NBN Atlas",
+    "year": "2026",
+    "title": "Occurrence web services guidance",
+    "details": "January 2026. Search data retrieved 4 December 2026; individual provider attribution retained in the analysis.",
+    "url": "https://docs.nbnatlas.org/wp-content/uploads/2026/02/Occurrence_ws_guidance_vers_Jan_26.pdf"
+  },
+  {
+    "key": "paths",
+    "author": "North Ayrshire Council",
+    "year": "n.d.",
+    "title": "Core Paths Plan: Map 1, Lochranza",
+    "details": "Official map and route table. Accessed 7 December 2026.",
+    "url": "https://www.north-ayrshire.gov.uk/Document-library/core-paths-plan-map1.pdf"
+  },
+  {
+    "key": "dbif",
+    "author": "Padovani, R., Ward, L., Smith, R.M. et al.",
+    "year": "2020",
+    "title": "Insect species richness for each plant species and insect-plant interactions from the Database of Insects and their Food Plants (DBIF), version 2",
+    "details": "NERC Environmental Information Data Centre. Dataset.",
+    "url": "https://doi.org/10.5285/33a825f3-27cb-4b39-b59c-0f8182e8e2e4"
+  },
+  {
+    "key": "perino",
+    "author": "Perino, A., Pereira, H.M., Navarro, L.M. et al.",
+    "year": "2019",
+    "title": "Rewilding complex ecosystems",
+    "details": "Science, 364, eaav5570. Conceptual framing.",
+    "url": "https://doi.org/10.1126/science.aav5570"
+  },
+  {
+    "key": "sbl",
+    "author": "Scottish Government",
+    "year": "2025",
+    "title": "Scottish biodiversity list",
+    "details": "Revised spreadsheet, updated 9 December 2025. Accessed 7 December 2026.",
+    "url": "https://www.gov.scot/publications/scottish-biodiversity-list/"
+  },
+  {
+    "key": "sssi",
+    "author": "Scottish Natural Heritage",
+    "year": "2011a",
+    "title": "Arran Northern Mountains Site of Special Scientific Interest: citation",
+    "details": "Site code 90. Notification reviewed 28 January 2011.",
+    "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/sssi-citation.pdf"
+  },
+  {
+    "key": "sms",
+    "author": "Scottish Natural Heritage",
+    "year": "2011b",
+    "title": "Arran Northern Mountains Site of Special Scientific Interest: site management statement",
+    "details": "Site code 90. Reviewed 28 January 2011; dated condition assessments retained.",
+    "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/site-management-statement.pdf"
+  },
+  {
+    "key": "ati",
+    "author": "Woodland Trust",
+    "year": "n.d.",
+    "title": "Ancient Tree Inventory",
+    "details": "Spatial inventory. Accessed December 2026. Data reproduced with permission of the Woodland Trust; source credits retained.",
+    "url": "https://www.arcgis.com/home/item.html?id=9d2d13b04d654ceb9ba6e0697c1e0c29"
+  },
+  {
+    "key": "visitarran",
+    "author": "VisitArran",
+    "year": "n.d.",
+    "title": "Welcome to VisitArran",
+    "details": "Island location and village directory. Accessed 8 December 2026.",
+    "url": "https://www.visitarran.com/"
+  }
+]

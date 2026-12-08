@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "insect_groups": 9,
+  "insect_max_absolute_difference": {
+    "sample_points": 0.0,
+    "caught_total": 0.0,
+    "caught_ticks": 0.0,
+    "caught_other": 0.0,
+    "mean_caught": 3.375077994860476e-14,
+    "mean_other": 3.375077994860476e-14
+  },
+  "bird_visits": 12,
+  "aquatic_matrix_cells": 77,
+  "R_execution": {
+    "engine": "R compiled to WebAssembly via WebR",
+    "webr": "0.6.1",
+    "R": "R version 4.6.0 (2026-04-24)",
+    "script": "code/plot_report_figures.R",
+    "status": "executed"
+  }
+}

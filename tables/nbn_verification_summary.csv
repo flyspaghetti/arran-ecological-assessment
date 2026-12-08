@@ -1,0 +1,7 @@
+﻿verification_status,accepted_by_provider,record_rows
+Accepted,True,679
+Accepted - considered correct,True,7546
+Accepted - correct,True,6966
+Unconfirmed,False,17
+Unconfirmed - not reviewed,False,1394
+Unconfirmed - plausible,False,532

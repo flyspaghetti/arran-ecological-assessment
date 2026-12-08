@@ -1,0 +1,159 @@
+{
+  "passed": 38,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "Working draft table reproduced: cleaned/insect_events.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: cleaned/water_sites.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: cleaned/bird_bat_events.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: tables/phase1_record_positions.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: tables/target_note_registry.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: tables/parcel_designation_intersections.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: analysis/site_comparison/tables/host_links_within_candidate_parcels.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: analysis/management/tables/pressure_resource_positions.csv",
+      "passed": true
+    },
+    {
+      "check": "Working draft table reproduced: analysis/management/tables/south_map_unit_review.csv",
+      "passed": true
+    },
+    {
+      "check": "405 taxon-bearing plant records",
+      "passed": true
+    },
+    {
+      "check": "Plant record IDs unique",
+      "passed": true
+    },
+    {
+      "check": "North vegetation has 68 taxon-bearing rows",
+      "passed": true
+    },
+    {
+      "check": "South vegetation has 299 taxon-bearing rows",
+      "passed": true
+    },
+    {
+      "check": "Bog plant table has 38 rows",
+      "passed": true
+    },
+    {
+      "check": "All insect occurrences link to defined events",
+      "passed": true
+    },
+    {
+      "check": "Insect event IDs unique",
+      "passed": true
+    },
+    {
+      "check": "75 daytime invertebrate sampling points",
+      "passed": true
+    },
+    {
+      "check": "North point count and catches",
+      "passed": true
+    },
+    {
+      "check": "South point count and catches",
+      "passed": true
+    },
+    {
+      "check": "Nine ponds all have positive catches",
+      "passed": true
+    },
+    {
+      "check": "South stream retains explicit zero",
+      "passed": true
+    },
+    {
+      "check": "All linked plants retain source IDs",
+      "passed": true
+    },
+    {
+      "check": "14 moth labels have in-parcel host links",
+      "passed": true
+    },
+    {
+      "check": "North 10 and South 8 linked labels",
+      "passed": true
+    },
+    {
+      "check": "24 South rhododendron locations",
+      "passed": true
+    },
+    {
+      "check": "12 species-level rhododendron locations",
+      "passed": true
+    },
+    {
+      "check": "Five exact pond/rhododendron joins",
+      "passed": true
+    },
+    {
+      "check": "81 habitat evidence positions",
+      "passed": true
+    },
+    {
+      "check": "55 target-note locations",
+      "passed": true
+    },
+    {
+      "check": "NBN cached retrieval has 17134 unique records",
+      "passed": true
+    },
+    {
+      "check": "Darwin Core event IDs unique",
+      "passed": true
+    },
+    {
+      "check": "Darwin Core occurrences all link to exported events",
+      "passed": true
+    },
+    {
+      "check": "R/Python plotted quantities agree",
+      "passed": true
+    },
+    {
+      "check": "Figure 1 output generated",
+      "passed": true
+    },
+    {
+      "check": "Figure 2 output generated",
+      "passed": true
+    },
+    {
+      "check": "Figure 3 output generated",
+      "passed": true
+    },
+    {
+      "check": "Figure 4 output generated",
+      "passed": true
+    },
+    {
+      "check": "Figure 5 output generated",
+      "passed": true
+    }
+  ],
+  "reference_role": "Frozen working-draft outputs used only for validation, never as analysis inputs."
+}

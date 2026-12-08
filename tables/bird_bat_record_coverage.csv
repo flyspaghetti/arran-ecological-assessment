@@ -1,0 +1,8 @@
+﻿protocol,site,event_state,events
+Bat classifier,North,positive_identifications,11
+Bat classifier,South,positive_identifications,11
+Bird classifier,North,positive_identifications,13
+Bird classifier,South,missing_or_unresolved,5
+Bird classifier,South,positive_identifications,14
+Point count,North,positive_identifications,6
+Point count,South,positive_identifications,6

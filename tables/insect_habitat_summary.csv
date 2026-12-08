@@ -1,0 +1,10 @@
+﻿site,habitat,protocol,sample_points,caught_total,caught_ticks,caught_other,mean_caught,mean_other,mapped_points
+North,Acid grassland,Sweep net,10,75.0,22.0,53.0,7.5,5.3,10
+North,Bog,Sweep net,1,11.0,2.0,9.0,11.0,9.0,0
+North,Bracken,Sweep net,15,145.0,105.0,40.0,9.666666666666666,2.6666666666666665,15
+North,Heathland,Sweep net,7,41.0,9.0,32.0,5.857142857142857,4.571428571428571,0
+North,Woodland,Branch beating,3,32.0,0.0,32.0,10.666666666666666,10.666666666666666,3
+South,Acid grassland,Sweep net,9,59.0,13.0,46.0,6.555555555555555,5.111111111111111,9
+South,Bracken,Sweep net,14,85.0,65.0,20.0,6.071428571428571,1.4285714285714286,14
+South,Scrub,Sweep net,6,39.0,22.0,17.0,6.5,2.8333333333333335,6
+South,Woodland,Branch beating,10,24.0,0.0,24.0,2.4,2.4,10

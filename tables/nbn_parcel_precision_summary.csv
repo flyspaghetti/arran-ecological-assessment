@@ -1,0 +1,11 @@
+﻿site,spatial_scope,record_rows,taxon_labels,provider_accepted_rows,year_min,year_max
+North,background only,6802,1124,6162,1874.0,2026.0
+North,background; uncertainty unknown,15,10,15,1837.0,1969.0
+North,centre inside; uncertainty crosses boundary,411,240,340,1979.0,2025.0
+North,uncertainty may overlap parcel,9702,867,8472,1500.0,2026.0
+North,uncertainty radius contained in parcel,185,95,184,1987.0,2018.0
+South,background only,6727,1089,6006,1913.0,2026.0
+South,background; uncertainty unknown,15,10,15,1837.0,1969.0
+South,centre inside; uncertainty crosses boundary,994,376,978,1979.0,2025.0
+South,uncertainty may overlap parcel,9135,834,7931,1500.0,2026.0
+South,uncertainty radius contained in parcel,244,117,243,1956.0,2024.0

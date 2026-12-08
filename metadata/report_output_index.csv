@@ -1,0 +1,6 @@
+report_item,question,output,generator
+Figure 1,Context and survey coverage,report_figures/M01_parcels_and_survey_coverage.png,code/build_visual_assets.py
+Figure 2,Habitat observations and provisional boundaries,report_figures/M03_habitat_evidence.png,code/build_habitat_map.py
+Figure 3,Insect catches with and without ticks,report_figures/R01_insect_sampling_and_ticks.png,code/plot_report_figures.R
+Figure 4,Aquatic catches and explicit zero,report_figures/R03_aquatic_record_matrix.png,code/plot_report_figures.R
+Figure 5,South ponds and rhododendron,report_figures/south_pressure_pond_evidence.png,analysis/management/code/finish_checkpoint.py

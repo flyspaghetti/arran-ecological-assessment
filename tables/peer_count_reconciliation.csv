@@ -1,0 +1,9 @@
+﻿measure,count,definition
+North vegetation source rows,69,Includes one habitat-only B4 row; does not mean 69 identified taxa
+North taxon-bearing plant rows,68,Excludes the row without a scientific name
+Vegetation raw numeric coordinate pairs,75,"21 North + 54 South, including one implausible South position"
+"Vegetation locally plausible coordinate pairs, habitat-only included",74,21 North + 53 South; no parcel-boundary exclusion
+Vegetation mapped taxon-bearing coordinate pairs,73,20 North + 53 South; excludes habitat-only and implausible position
+Associated bog-table coordinate pairs,7,"Seven South positions, separate from vegetation-group positions"
+"Mapped taxon-bearing plant coordinate pairs, all plant groups",80,Previous 80-position figure: includes bog group; excludes habitat-only row
+"Mapped habitat-evidence coordinate pairs, all plant groups and habitat-only",81,Updated 81-position figure: preserves the North B4 habitat-only record

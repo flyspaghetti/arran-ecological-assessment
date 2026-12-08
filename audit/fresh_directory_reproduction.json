@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "test": "Public repository copy plus v2 assessor supplement, extracted into a fresh directory containing spaces.",
+  "stages": 20,
+  "seconds": 29.651,
+  "report_checks": 38,
+  "source_hashes_checked_before_and_after": true,
+  "working_draft_reference_comparisons": 9,
+  "data_sources_refreshed": false,
+  "dependencies": "Previously installed pinned Python runtime and official WebR 0.6.1 / R 4.6.0."
+}

@@ -1,0 +1,105 @@
+﻿data_resource_uid,data_resource_name,data_provider,license,record_rows,taxon_labels,year_min,year_max
+dr1129,Mayfly (Ephemeroptera) Data for Great Britain for 1906-2017,Riverfly Recording Schemes,CC-BY-NC,8,4,2005.0,2007.0
+dr1135,"Stonefly (Plecoptera) records from Britain and Ireland, via iRecord",Riverfly Recording Schemes,CC-BY-NC,1,1,2024.0,2024.0
+dr1138,UK Jellyfish Sightings from 2003 to 2022,Marine Conservation Society,CC-BY-NC,8,3,2007.0,2021.0
+dr1141,Millipede (Diplopoda) records for Britain and Ireland to 2005,Biological Records Centre,CC-BY-NC,1,1,1998.0,1998.0
+dr1215,"Shieldbug and allied species records, from iRecord",Terrestrial Heteroptera Recording Scheme (Shieldbugs & allied species),CC-BY,7,3,1874.0,2026.0
+dr1215,"Shieldbug and allied species records, from iRecord",Terrestrial Heteroptera Recording Scheme (Shieldbugs & allied species),CC-BY-NC,1,1,2024.0,2024.0
+dr1223,UK abstract from Nottingham City Museums & Galleries (NCMG) Insect Collection Baseline database,Nottinghamshire Biological and Geological Records Centre,CC-BY-NC,1,1,1913.0,1913.0
+dr1309,Glasgow Museums BRC: Mammals,Glasgow Museums Biological Records Centre,CC-BY-NC,7,4,2008.0,2016.0
+dr1363,Invertebrate records from sites that are mainly across Scotland,Buglife,CC-BY-NC,1,1,1997.0,1997.0
+dr1383,Wider Countryside Butterfly Scheme (WCBS),UK Butterfly Monitoring Scheme,OGL,20,4,2011.0,2012.0
+dr1385,Reptiles and Amphibians Dataset,Biological Records Centre,CC-BY,2,2,1833.0,1986.0
+dr1390,Pseudoscorpion Recording Scheme of the UK,Biological Records Centre,CC-BY,3,2,1996.0,1997.0
+dr1429,Verified marine records from Indicia-based surveys,Marine Biological Association,CC-BY,6,2,2023.0,2025.0
+dr1429,Verified marine records from Indicia-based surveys,Marine Biological Association,CC-BY-NC,2,2,2019.0,2024.0
+dr1488,UK Basking Shark sightings from 1987 to 2016,Marine Conservation Society,CC-BY-NC,14,1,1989.0,2015.0
+dr1571,Chrysomelidae beetle data from iRecord,Chrysomelidae Recording Scheme,CC-BY,8,3,2011.0,2022.0
+dr1572,Longhorn beetle (Cerambycidae) data from iRecord,The National Longhorn Beetle Recording Scheme,CC-BY,1,1,2021.0,2021.0
+dr1817,Royal Botanic Garden Edinburgh Herbarium (E),Royal Botanic Garden Edinburgh,CC-BY-NC,3,2,1884.0,1969.0
+dr1850,Silphidae Recording Scheme - data verified via iRecord,Silphidae Recording Scheme,CC-BY,3,2,2018.0,2022.0
+dr1916,Weevil and Bark Beetle records via iRecord,Biological Records Centre,CC-BY,15,13,2011.0,2026.0
+dr1953,Sawfly (Symphyta) records from iRecord,Biological Records Centre,CC-BY,2,2,2016.0,2026.0
+dr1973,Glasgow Museums BRC: Carabidae,Glasgow Museums Biological Records Centre,CC-BY-NC,4,3,1918.0,2008.0
+dr1976,Glasgow Museums BRC: Hemiptera,Glasgow Museums Biological Records Centre,CC-BY-NC,1,1,1874.0,1874.0
+dr2014,Record Pool,Amphibian and Reptile Groups of the UK,CC-BY-NC,1,1,2016.0,2016.0
+dr2046,Diptera records from iRecord for families not covered by a recording scheme,Biological Records Centre,CC-BY,4,4,2023.0,2025.0
+dr2140,"Bee, wasp and ant (Hymenoptera: Aculeata) records verified via iRecord",Biological Records Centre,CC-BY,2,2,2017.0,2021.0
+dr2141,Bryophyte records via iRecord,British & Irish Bryological Society,CC-BY,1,1,2018.0,2018.0
+dr2142,Coleoptera records from iRecord for families not covered by a recording scheme,Biological Records Centre,CC-BY,15,13,2011.0,2026.0
+dr2142,Coleoptera records from iRecord for families not covered by a recording scheme,Biological Records Centre,CC-BY-NC,3,2,2022.0,2024.0
+dr218,Scottish river macro-invertebrate records from 2007 collected by SEPA,Scottish Environment Protection Agency,OGL,55,32,2007.0,2007.0
+dr2250,UK Cranefly Recording Scheme - records verified via iRecord,UK Cranefly Recording Scheme,CC-BY,7,5,2021.0,2025.0
+dr230,River macroinvertebrate data for 2005 and 2006,Scottish Environment Protection Agency,OGL,71,33,2005.0,2006.0
+dr2370,Birds (BTO/JNCC/RSPB partnership),British Trust for Ornithology,OGL,1638,41,1945.0,2024.0
+dr2377,Ground Beetle Recording Scheme - data verified via iRecord,Biological Records Centre,CC-BY,29,19,1981.0,2026.0
+dr2377,Ground Beetle Recording Scheme - data verified via iRecord,Biological Records Centre,CC-BY-NC,1,1,2023.0,2023.0
+dr2377,Ground Beetle Recording Scheme - data verified via iRecord,Biological Records Centre,CC0,1,1,2022.0,2022.0
+dr2378,Tachinid Recording Scheme - Tachinid fly records verified via iRecord,Biological Records Centre,CC-BY,1,1,2013.0,2013.0
+dr2380,Birds (BTO+partners) 2006 - 2010,British Trust for Ornithology,CC-BY-NC,1136,104,2006.0,2010.0
+dr2381,Birds (BTO+partners) 2011 - 2015,British Trust for Ornithology,CC-BY-NC,1052,101,2011.0,2015.0
+dr2382,Birds (BTO+partners) 2016 - 2020,British Trust for Ornithology,CC-BY-NC,1274,91,2016.0,2020.0
+dr2421,Soldier Beetles and Allies Recording Scheme - data verified via iRecord,Soldier Beetles and Allies Recording Scheme,CC-BY,3,2,2018.0,2018.0
+dr2451,Mammal Mapper App Sighting Records,Mammal Society,CC-BY,3,1,2020.0,2021.0
+dr2563,1776-1997 Paul F. Clark North East Atlantic Crab Atlas - Version 2.4,Marine Biological Association,CC-BY-NC,1,1,1978.0,1978.0
+dr2586,Glasgow Museums Biological Records Centre: Coleoptera: Silphidae,Glasgow Museums Biological Records Centre,CC-BY-NC,2,2,1920.0,2009.0
+dr2674,Auchenorrhyncha Recording Scheme - records for UK verified via iRecord,Biological Records Centre,CC-BY,3,3,2023.0,2026.0
+dr2674,Auchenorrhyncha Recording Scheme - records for UK verified via iRecord,Biological Records Centre,CC-BY-NC,2,2,2024.0,2026.0
+dr2677,Collection Specimens,"Natural History Museum, London",CC0,13,9,1837.0,1953.0
+dr2690,"Southern Scotland Bat Survey, 2016",NatureScot,OGL,368,4,2016.0,2016.0
+dr2701,iSpot British Isles observations,iSpot,CC-BY-NC,8,7,2005.0,2013.0
+dr2747,Small Acalypterate Families Recording Scheme - records via iRecord,Dipterists Forum,CC-BY,2,1,2025.0,2026.0
+dr2769,Records of amphibians and reptiles via iRecord,Amphibian and Reptile Conservation,CC-BY,11,5,1986.0,2025.0
+dr2769,Records of amphibians and reptiles via iRecord,Amphibian and Reptile Conservation,CC-BY-NC,2,1,2022.0,2025.0
+dr2981,"Butterfly distribution records for the UK from Butterfly Conservation, up to 2019",Butterfly Conservation,CC-BY-NC,168,20,1972.0,2019.0
+dr2992,Birda - Global Observation Dataset (UK records),Birda,CC-BY,30,28,2021.0,2023.0
+dr3044,Bryophyte data for Great Britain and Ireland from the British Bryological Society held by BRC,British Bryological Society,CC-BY,178,139,1968.0,2018.0
+dr3162,Birds (BTO+partners) 2021 - 2023,British Trust for Ornithology,CC-BY-NC,1753,107,2021.0,2025.0
+dr3215,Records from iRecord not covered by a national recording scheme,Biological Records Centre,CC-BY,17,9,2023.0,2026.0
+dr3369,"Plant bugs and allied species records, from iRecord",Terrestrial Heteroptera Recording Scheme (Plantbugs and allied species),CC-BY,11,7,2021.0,2026.0
+dr3370,Hoverfly records verified via iRecord,Biological Records Centre,CC-BY,10,6,2013.0,2026.0
+dr339,SNH Bat Casework records 1970-2007,NatureScot,OGL,3,1,1970.0,1999.0
+dr3464,Springtail Recording Scheme - records verified via iRecord,Springtail Recording Scheme,CC-BY,8,3,2024.0,2026.0
+dr3716,Bird records via iRecord - unverified records,Biological Records Centre,CC-BY,36,17,1983.0,2025.0
+dr3716,Bird records via iRecord - unverified records,Biological Records Centre,CC-BY-NC,14,6,2022.0,2026.0
+dr3716,Bird records via iRecord - unverified records,Biological Records Centre,CC0,13,7,2017.0,2026.0
+dr3782,Fungus Conservation Trust - CATE,Fungus Conservation Trust,CC-BY-NC,13,12,1980.0,2018.0
+dr3996,"Plant Atlas 2020 - vascular plant and charophyte 2 x 2 km grid square locations, subdivided by survey period, up to 2019",Botanical Society of Britain & Ireland,CC-BY,1703,399,1500.0,2010.0
+dr4127,Birdex Bird Sightings,Birdex,CC-BY,149,43,2026.0,2026.0
+dr4163,Lichen and lichenicolous fungi records held by BLS,British Lichen Society,CC-BY-NC,81,80,1981.0,2024.0
+dr449,"Bird Conservation Targeting Project (BCTP) in the UK, 2006-2011",Royal Society for the Protection of Birds,CC-BY,18,11,2006.0,2006.0
+dr460,"Bird Conservation Targeting Project (BCTP) in the UK, archived data (2001-2010) ",Royal Society for the Protection of Birds,CC-BY,19,9,2004.0,2005.0
+dr475,"1921-Onwards, Swift Screaming Parties, UK",Royal Society for the Protection of Birds,CC0,1,1,2011.0,2011.0
+dr481,Butterfly distributions for Scotland  from Butterfly Conservation and the Biological Records Centre,Butterfly Conservation,CC-BY-NC,137,18,1972.0,2014.0
+dr495,Scotland Otter Survey Database,Joint Nature Conservation Committee,OGL,3,1,1979.0,1991.0
+dr497,Vegetation surveys of coastal shingle in Great Britain,Joint Nature Conservation Committee,OGL,479,67,1989.0,1989.0
+dr528,Birds (BTO+partners) to 2005,British Trust for Ornithology,CC-BY-NC,130,56,1989.0,2005.0
+dr529,Non-avian taxa (BTO+partners),British Trust for Ornithology,CC-BY-NC,72,10,2004.0,2025.0
+dr655,Other BSBI Scottish data up to 2018,Botanical Society of Britain & Ireland,CC-BY-NC,4951,429,1883.0,2024.0
+dr671,"National Mammal Atlas Project, online recording",Mammal Society,CC-BY,1,1,2013.0,2013.0
+dr671,"National Mammal Atlas Project, online recording",Mammal Society,CC-BY-NC,60,10,1985.0,2022.0
+dr677,Conchological Society of Great Britain & Ireland: non-marine molluscs (Great Britain),Conchological Society of Great Britain & Ireland,CC-BY,15,13,2003.0,2025.0
+dr680,Soldierflies and Allies Recording Scheme - data verified via iRecord,Soldierflies and Allies Recording Scheme,CC-BY,1,1,2026.0,2026.0
+dr681,National Trust for Scotland Species Records,National Trust for Scotland,CC-BY,75,36,2011.0,2017.0
+dr683,Cranefly (Diptera; Tipuloidea) records for Britain to 2016,Biological Records Centre,CC-BY,15,15,1986.0,1990.0
+dr686,Water Beetle Surveys from Britain and Ireland,Balfour-Browne Club,CC0,41,29,1979.0,1998.0
+dr706,Orthoptera and Allied Insects of the British Isles data from iRecord,Grasshopper Recording Scheme,CC-BY,1,1,2024.0,2024.0
+dr706,Orthoptera and Allied Insects of the British Isles data from iRecord,Grasshopper Recording Scheme,CC-BY-NC,3,2,2022.0,2024.0
+dr713,Grasshopper and Cricket (Orthoptera) and related species records from Britain and Ireland to 2007,Biological Records Centre,CC-BY,1,1,1997.0,1997.0
+dr731,"Odonata, including both dragonfly and damselfly records, collected and collated by the BDS Recording Scheme, belonging to the British Dragonfly Society, for Great Britain covering the period 1800-2025.",British Dragonfly Society Recording Scheme,CC-BY,81,9,1956.0,2025.0
+dr732,Caddisfly (Trichoptera) records from Britain (excluding Northern Ireland and Channel Islands) up to July 2024 from the National Trichoptera (Caddisfly) Recording Scheme,Biological Records Centre,CC-BY,7,5,1969.0,2004.0
+dr736,UK Ladybird Survey data from iRecord,Biological Records Centre,CC-BY,14,2,2022.0,2026.0
+dr741,Database for the Atlas of Freshwater Fishes,Biological Records Centre,CC-BY,10,5,1990.0,1990.0
+dr742,"Caddisfly (Trichoptera) records from Britain and Ireland, via iRecord",Biological Records Centre,CC-BY,9,4,2024.0,2026.0
+dr743,"Mammal records from Britain from the Atlas of Mammals (1993), with some subsequent records",Biological Records Centre,CC-BY,11,8,1965.0,1985.0
+dr744,Soldier Beetle and Jewel Beetle (Coleoptera; Cantharoidea and Buprestoidea) records for Britain and Ireland to 2000 ,Biological Records Centre,CC-BY,5,4,1996.0,1998.0
+dr747,"Species data for Scottish waters held and managed by Scottish Natural Heritage, derived from benthic surveys 1993 to 2018",NatureScot,OGL,109,23,2010.0,2010.0
+dr749,Seasearch Marine Surveys in Scotland,Seasearch,CC-BY,115,82,2017.0,2017.0
+dr756,Conchological Society of Great Britain & Ireland: marine mollusc records,Conchological Society of Great Britain & Ireland,CC-BY-NC,109,61,1990.0,2003.0
+dr789,"Macro-moth distribution records for the UK from Butterfly Conservation, up to 2019",Butterfly Conservation,CC-BY-NC,407,123,1956.0,2019.0
+dr880,Fungal Records Database of Britain and Ireland,British Mycological Society,CC-BY,50,41,1980.0,2008.0
+dr880,Fungal Records Database of Britain and Ireland,British Mycological Society,CC-BY-NC,1,1,2022.0,2022.0
+dr883,Marine Nature Conservation Review (MNCR) and associated benthic marine data held and managed by JNCC,Joint Nature Conservation Committee,OGL,86,84,1978.0,1978.0
+dr949,The Scottish Squirrel Database,Scottish Wildlife Trust,CC-BY,77,1,1996.0,2025.0
+dr957,Roost Count,Bat Conservation Trust,OGL,1,1,2000.0,2000.0
+dr965,HBRG Insects Dataset Vol 1,Highland Biological Recording Group,CC-BY,4,4,2004.0,2004.0

@@ -1,0 +1,341 @@
+{
+  "public_repository": "https://github.com/flyspaghetti/arran-ecological-assessment",
+  "publication_scope": "Code, metadata, aggregate results, and two R figures. Detailed inputs and frozen validation tables supplied separately to assessors.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 1195,
+      "sha256": "8c01847a3bfc73d3f09cea77b463dc1db9c4c6a169da89a7e83924828d94f231"
+    },
+    {
+      "path": "DATA_DICTIONARY.md",
+      "bytes": 11979,
+      "sha256": "d6654ce6b3badd1a4fe65b9b9e7a1c26449371894adfa26b8a1147f8e53fb249"
+    },
+    {
+      "path": "INPUTS.md",
+      "bytes": 1624,
+      "sha256": "7327781317058b86e7143143e758e1ac2572a8f7c948e783485c8362e1e0c10d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7078,
+      "sha256": "d510cb015c60347b3ab446745ff3af34f88dc8016af8c0499912869184e3a9e0"
+    },
+    {
+      "path": "START_HERE_ZH.md",
+      "bytes": 1226,
+      "sha256": "03b70d28dcf4eb8f03d5371c8917956ddc90f08ffefc7a21e14903ea0033cbeb"
+    },
+    {
+      "path": "analysis/management/code/add_participant_context.py",
+      "bytes": 1376,
+      "sha256": "e6d76244f2d90a499b8d9ad29ead48530c6e5e5fcad2efe9c582dd52ba5ea058"
+    },
+    {
+      "path": "analysis/management/code/build_decisions.py",
+      "bytes": 21396,
+      "sha256": "604903ce829e53332ab6cb2cf115ee9d4c0ad96fc5fde6f810e242d3bea442de"
+    },
+    {
+      "path": "analysis/management/code/connect_pressure_resources.py",
+      "bytes": 3809,
+      "sha256": "5f22e3210cfd78a1fc9a006131b6dda9f6270705ba5e5b5da2a067b646f48e37"
+    },
+    {
+      "path": "analysis/management/code/finish_checkpoint.py",
+      "bytes": 7273,
+      "sha256": "455f9ae8b1da0f78865258edd796ea30f6037bf8cc3a6c3e9429e2badf3d8f03"
+    },
+    {
+      "path": "analysis/management/code/recover_south_map.py",
+      "bytes": 10516,
+      "sha256": "62a7b050b7633ac2b0bfc181f8b3bbe152d386133827b52ee9fbe9ba5dc2deac"
+    },
+    {
+      "path": "analysis/management/sources/participant_methods_2026-12-06.md",
+      "bytes": 2043,
+      "sha256": "4abf1da2b57fd8fa8d926f62c77eef7c915e7acffb8fed43ff2c2d9777d3363f"
+    },
+    {
+      "path": "analysis/resource_links/analyse_resource_links.py",
+      "bytes": 11623,
+      "sha256": "6cb6d290112f04887cfaa1230d8197b0154eb5fcd80031bcd56db899b569e982"
+    },
+    {
+      "path": "analysis/site_comparison/build_comparison.py",
+      "bytes": 18403,
+      "sha256": "f05fb7c38ccea0c0f2b164a13a3c0e69b661a4f1728274282a629bba46af7cfc"
+    },
+    {
+      "path": "arran-ecological-assessment.Rproj",
+      "bytes": 156,
+      "sha256": "49e0757012ad1cdfee4efb09d72557166c7cfd5bbbd3fca55b0c4514528e8719"
+    },
+    {
+      "path": "audit/fresh_directory_reproduction.json",
+      "bytes": 429,
+      "sha256": "03f9319be56253419694121d84006912d9f2cc9bd679d2b32fd7d89fcc9cf38b"
+    },
+    {
+      "path": "audit/r_execution.json",
+      "bytes": 176,
+      "sha256": "887333529e5511f5fadd65a36ab85a00ccaea5861c93ad3b2dad276253c9f0e6"
+    },
+    {
+      "path": "audit/report_validation.json",
+      "bytes": 3770,
+      "sha256": "a863cca2eddce45c2700359725cd9d38447af95794b4759fe3db072740c41e0a"
+    },
+    {
+      "path": "audit/sssi_overlap_provenance.json",
+      "bytes": 4046,
+      "sha256": "d2708fd2b82a3e13063644cddd91d17924527d6e660cc9357aaa081e2dc0ee57"
+    },
+    {
+      "path": "audit/visual_numeric_validation.json",
+      "bytes": 530,
+      "sha256": "49f83fba3ebb42bbbf0a8ec9c2005d1e7885fa7ad72fde39d5358e93c2b101c5"
+    },
+    {
+      "path": "code/audit_peer_feedback.py",
+      "bytes": 10402,
+      "sha256": "a9936a1f5490a41e07a2e43e7581216c2294a99e363bee904caa1e76dbd6b1ba"
+    },
+    {
+      "path": "code/build_analysis.py",
+      "bytes": 40954,
+      "sha256": "9d903266551b99e41554359805ff489a3a78d60847849fc44e5d54fbaf76556e"
+    },
+    {
+      "path": "code/build_ati_context.py",
+      "bytes": 2337,
+      "sha256": "9664f5ba70af7b08132e1159d47527f030bed68163451538e34a642a99cf1160"
+    },
+    {
+      "path": "code/build_habitat_map.py",
+      "bytes": 4679,
+      "sha256": "3ed8791bee8a3bde253322b4159d3d1a662a5380eb4e30d5c867f22853ca29da"
+    },
+    {
+      "path": "code/build_nbn_baseline.py",
+      "bytes": 9908,
+      "sha256": "565998472c7256b3b118fa802781bdf5c5bc37452b2b631d145bbb2a08e4fdcf"
+    },
+    {
+      "path": "code/build_parcel_baseline.py",
+      "bytes": 8634,
+      "sha256": "e18b093da05751405a7761c841dc5a2677ac68a641ba28a58a3aa30a0ac83eed"
+    },
+    {
+      "path": "code/build_phase1_evidence.py",
+      "bytes": 5388,
+      "sha256": "999783f736f8cdec09cc2aa855e33237d30c618ecd9823d44f280b0195c73686"
+    },
+    {
+      "path": "code/build_spatial.py",
+      "bytes": 18246,
+      "sha256": "1ed0eb9e440ac631f9f82fe8026c5aa7f766f0fc5266051f16bbe2bb17a7b01b"
+    },
+    {
+      "path": "code/build_visual_assets.py",
+      "bytes": 9763,
+      "sha256": "bd3b79d028fa065ed60be8f1f190477f259a2b27867d9f332e47f86c3f04099c"
+    },
+    {
+      "path": "code/catalogue_outputs.py",
+      "bytes": 2711,
+      "sha256": "f07180de59b2591b397e5185c3e825a0768d67d8e95f711eb0fbcadff1fd34ff"
+    },
+    {
+      "path": "code/export_standard_tables.py",
+      "bytes": 9159,
+      "sha256": "41306e4e5252c665ddf75816bf26b56496b3aa988abd896905dfa126e8f68728"
+    },
+    {
+      "path": "code/plot_report_figures.R",
+      "bytes": 8300,
+      "sha256": "ed7c67a0af637ddc0c9fa007598c67820a353907ba50a11722013b269ff21aed"
+    },
+    {
+      "path": "code/run_r_with_webr.mjs",
+      "bytes": 1446,
+      "sha256": "288869457d397aa0ee784bb2ea9daedab05562d993809a7d66936415af7eafa3"
+    },
+    {
+      "path": "code/validate_report_results.py",
+      "bytes": 4423,
+      "sha256": "f015e6d8518918a08bb697ed7316ddde42150f786f9ab811b8c7a21971f8a1d7"
+    },
+    {
+      "path": "docs/ANALYSIS_DECISIONS.md",
+      "bytes": 3420,
+      "sha256": "bb0d5b98150a6de16645aa2f1878edc0d16b8f2a84d796a3c944b2c0211a3d5e"
+    },
+    {
+      "path": "docs/PUBLISH_GUIDE_ZH.md",
+      "bytes": 760,
+      "sha256": "e2554024e69aa21c89f3465d9f36ea76c48878cf1644b719fca548a7511545e3"
+    },
+    {
+      "path": "docs/R_RUNTIME.md",
+      "bytes": 1014,
+      "sha256": "2b5d0bd01e49346a1fcd08374a037c94a0bd8452bc13cb20bebb66f7b9daf61b"
+    },
+    {
+      "path": "metadata/code_adaptations.md",
+      "bytes": 1401,
+      "sha256": "df4dd539ccdd6d6ece198ae8fdce357c9fa7649123ab77041ab679dfddc71f6e"
+    },
+    {
+      "path": "metadata/executed_environment.json",
+      "bytes": 400,
+      "sha256": "866883c7d342fa3ff9b13a6ecf3aa384ad9db183d826a00742d517104f2c1238"
+    },
+    {
+      "path": "metadata/file_catalogue.csv",
+      "bytes": 37954,
+      "sha256": "2164787634abfa956b0c15c1517f350da76b4d4e036c2ea1713affbef0e5dd31"
+    },
+    {
+      "path": "metadata/input_manifest.csv",
+      "bytes": 7684,
+      "sha256": "8c507c14e6ef77e1f7baf2322fbdf213742b972ef2f718e6525657272a20ddba"
+    },
+    {
+      "path": "metadata/nbn_retrieval_manifest.json",
+      "bytes": 8262,
+      "sha256": "d61cf318a646b6d993fccce32062592db96f85568de3b9bb03d7913b7a790382"
+    },
+    {
+      "path": "metadata/reference_comparisons.json",
+      "bytes": 4109,
+      "sha256": "4e321fa0d85a05b26d84e9a39bdbab4e0185f8264f994d6849f0c8ae01e01e07"
+    },
+    {
+      "path": "metadata/report_output_index.csv",
+      "bytes": 653,
+      "sha256": "96e933654dfeec70450dd6566dde82cec2cb5fa3fb1bd6dc39d4a3c7c496b6b8"
+    },
+    {
+      "path": "metadata/report_references.json",
+      "bytes": 9623,
+      "sha256": "303a7600223d1d0807e33fa1c18f05c9a4ee8e467df8d244c226de1539289248"
+    },
+    {
+      "path": "metadata/source_register.csv",
+      "bytes": 3218,
+      "sha256": "96ef2ca04765e02a2964241348894adeacce3185319b1cebbfd63e8d2e8aa517"
+    },
+    {
+      "path": "report_figures/R01_insect_sampling_and_ticks.pdf",
+      "bytes": 13559,
+      "sha256": "b01961bfa488dd3067f749932dd24977950a099ebb8756385d8bb8ff40f5bcd7"
+    },
+    {
+      "path": "report_figures/R01_insect_sampling_and_ticks.png",
+      "bytes": 160345,
+      "sha256": "c81cf4507b5ce3d35f0c1f0c740e2a0abf3824cb1530fcac4e3e4db17df0c40e"
+    },
+    {
+      "path": "report_figures/R01_insect_sampling_and_ticks.svg",
+      "bytes": 122096,
+      "sha256": "c8239cf598a849020deae9e4fff104e2cab1697ce8473d22cbe9024d9f31bfac"
+    },
+    {
+      "path": "report_figures/R03_aquatic_record_matrix.pdf",
+      "bytes": 5927,
+      "sha256": "b3931871123c3c5a7e8ab403c08dd336f78ec5cdbb9bd4c2f29057161997bc3a"
+    },
+    {
+      "path": "report_figures/R03_aquatic_record_matrix.png",
+      "bytes": 195129,
+      "sha256": "c601d49f384d1133d851ebc1ea716c91282ac51b8fb9290129fc9b7c7ecf6595"
+    },
+    {
+      "path": "report_figures/R03_aquatic_record_matrix.svg",
+      "bytes": 88195,
+      "sha256": "7864071192ecc91ac75a99118ef2633ad3fde873cd4015a22c9542627406d61d"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 122,
+      "sha256": "3b9d02083782ea75adfe619efb8ab5a2a469a3c0959f28bc36e665f6a4af6c3a"
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 8541,
+      "sha256": "0d0a3827debab1b2e05b26c5f0b70540dc47c7b9b6ce200fd155a055ceed4402"
+    },
+    {
+      "path": "tables/bird_bat_record_coverage.csv",
+      "bytes": 370,
+      "sha256": "c88775ac397ca697c6cd83d0730609366b17cb6c0bb8520eaf11ff2f391318eb"
+    },
+    {
+      "path": "tables/event_inventory_summary.csv",
+      "bytes": 502,
+      "sha256": "94ad78bc61089163161fb3c23c1afaa99b50687c2652f044ecb27fe23071c8b2"
+    },
+    {
+      "path": "tables/insect_habitat_summary.csv",
+      "bytes": 761,
+      "sha256": "58ea1370424659e274c5ef2ab7c8d6c0eb3b4587a8dbb14fab2d54d58ae2ee58"
+    },
+    {
+      "path": "tables/nbn_dataset_attribution.csv",
+      "bytes": 12581,
+      "sha256": "a60dcf8edc52fb9954411dd3e9b70165a6b978e7737f0f9341c7670886bede1b"
+    },
+    {
+      "path": "tables/nbn_parcel_precision_summary.csv",
+      "bytes": 735,
+      "sha256": "57c1f5e336913ed038afa85af114a14cee6faa24260eaa4bc18d06c34b40cdf1"
+    },
+    {
+      "path": "tables/nbn_record_precision.csv",
+      "bytes": 137,
+      "sha256": "13a011985ea6200e10d790a3bcb6f692e974f81f86b101e7b20df9d707f8a701"
+    },
+    {
+      "path": "tables/nbn_selected_feature_summary.csv",
+      "bytes": 1488,
+      "sha256": "00b70bcfd3a793d7b32d8d58c6f5df73faa80d3b4f65c58bceba72238a619f17"
+    },
+    {
+      "path": "tables/nbn_verification_summary.csv",
+      "bytes": 236,
+      "sha256": "fa8ade87c7739ccc86a7782991ee796af6032fb1e07e0f6807d1f5256672b89a"
+    },
+    {
+      "path": "tables/parcel_designation_intersections.csv",
+      "bytes": 2370,
+      "sha256": "17619581675fa250dd66589d0b4f81eb60ab84414d9ed15f57b9a3479a8c176e"
+    },
+    {
+      "path": "tables/parcel_survey_coverage.csv",
+      "bytes": 408,
+      "sha256": "b2f0410a173b47a8e0039339360ccf7b185d2a4d1be4a1c5f01a5ce8eb7429f0"
+    },
+    {
+      "path": "tables/peer_count_reconciliation.csv",
+      "bytes": 955,
+      "sha256": "df1411d8b86dab45217f7a0a56b8272b84045444b46926c96df6d7a20a61c157"
+    },
+    {
+      "path": "tables/plant_record_summary.csv",
+      "bytes": 190,
+      "sha256": "d6857d5ff4154dab6a43370f0fbded6898445bac3c71c491716fa6b3e5ba79af"
+    },
+    {
+      "path": "tables/protected_overlay_summary.csv",
+      "bytes": 742,
+      "sha256": "39d1944978a9d526e3c29b5fe8ce50cfac07508d17639da2fcfa4a16ba234b07"
+    },
+    {
+      "path": "tables/sssi_geometry_audit.csv",
+      "bytes": 376,
+      "sha256": "c17bbc80eec7aa881584c8ef22e8ae4869331c71feb87da2662d32fd6e489bdd"
+    }
+  ]
+}

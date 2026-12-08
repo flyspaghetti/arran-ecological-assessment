@@ -1,0 +1,97 @@
+{
+  "snapshot_retrieved": "2026-12-04",
+  "review_date": "2026-12-05",
+  "layer_url": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0",
+  "layer_name": "Sites of Special Scientific Interest",
+  "selected_reference_features": [
+    {
+      "NAME": "Arran Northern Mountains",
+      "PA_CODE": 90,
+      "STATUS": "Current",
+      "EUROPEAN_CODE": "135671",
+      "TYPE": "MIXED",
+      "SITE_HA": 12092.51,
+      "FEATURE_HA": 12092.51,
+      "UPDATED": 1386288000000,
+      "MPA_NETWORK": "N",
+      "GEOGRAPHIC_LOCATION": "TERRESTRIAL",
+      "OBJECTID": 8936,
+      "Shape__Area": 120925127.31639099,
+      "Shape__Length": 62177.97041519289
+    }
+  ],
+  "layer_editing_info": {
+    "lastEditDate": 1795189795073,
+    "schemaLastEditDate": 1795189795073,
+    "dataLastEditDate": 1795189795073
+  },
+  "layer_last_edit_utc": "2026-11-20T15:49:55.073000+00:00",
+  "release_note": "No immutable release label supplied. Local snapshot hashes and metadata timestamps identify this input. ArcGIS currentVersion is server software, not boundary version.",
+  "source_coordinates": "KML and downloaded GeoJSON use longitude/latitude EPSG:4326; service native CRS EPSG:27700",
+  "area_crs": "EPSG:27700",
+  "axis_order": "always_xy=True",
+  "transformation": "Inverse of OSGB36 to WGS 84 (6) + British National Grid (with axis order normalized for visualization)",
+  "transformation_pipeline": "+proj=pipeline +step +proj=unitconvert +xy_in=deg +xy_out=rad +step +proj=push +v_3 +step +proj=cart +ellps=WGS84 +step +inv +proj=helmert +x=446.448 +y=-125.157 +z=542.06 +rx=0.15 +ry=0.247 +rz=0.842 +s=-20.489 +convention=position_vector +step +inv +proj=cart +ellps=airy +step +proj=pop +v_3 +step +proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy",
+  "transformation_accuracy_m": 2.0,
+  "accuracy_note": "PROJ operation accuracy metadata; not measured field-coordinate accuracy or a boundary error radius.",
+  "operation": "Union selected named SSSI feature; intersect each original course parcel; area(intersection)/area(parcel)*100. No buffering, snapping or geometry repair.",
+  "scope": "Reference-boundary overlap only. Neither AWI area nor present habitat cover. Percentage does not measure restoration benefit.",
+  "geometry_results": [
+    {
+      "site": "North",
+      "parcel_valid": true,
+      "reference_valid": true,
+      "parcel_area_m2": 749660.2649001143,
+      "reference_intersection_m2": 0.0,
+      "parcel_area_ha": 74.96602649001143,
+      "intersection_ha": 0.0,
+      "overlap_percent": 0.0,
+      "reference_name": "Arran Northern Mountains",
+      "site_code": 90
+    },
+    {
+      "site": "South",
+      "parcel_valid": true,
+      "reference_valid": true,
+      "parcel_area_m2": 696804.9013720122,
+      "reference_intersection_m2": 639475.7488320535,
+      "parcel_area_ha": 69.68049013720122,
+      "intersection_ha": 63.94757488320535,
+      "overlap_percent": 91.77256755412063,
+      "reference_name": "Arran Northern Mountains",
+      "site_code": 90
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0"
+  },
+  "sources": [
+    {
+      "file": "raw/maps/proposed_northsite.kml",
+      "sha256": "4bee118f86087696e56c5a6ec2c6f60af388bc4e14e388a2836a9f3c3233fd54",
+      "bytes": 3511
+    },
+    {
+      "file": "raw/maps/proposed_southsite.kml",
+      "sha256": "cc7d1e718265508a1767e090789e186e5b7b7d88cf755fe5d3d8a5e9bb8d7395",
+      "bytes": 3245
+    },
+    {
+      "file": "raw/maps/proposed_sites.kml",
+      "sha256": "eab71b8c0e2ed235fdd3c798abdd6d658449be2f3f2dde692e56fc502cdc1ef1",
+      "bytes": 4498
+    },
+    {
+      "file": "raw/deskstudy/sssi_arran.geojson",
+      "sha256": "fc4effcd0b0b6a75ab504b889c15798eabd010e15ed05fe2a80e9019c68aa363",
+      "bytes": 193402
+    },
+    {
+      "file": "raw/deskstudy/sssi_layer_metadata.json",
+      "sha256": "5ef7c0c721b862d5e0f02807e2a9f861c3fd7af01556c4394890c9865040b5d1",
+      "bytes": 11567
+    }
+  ]
+}

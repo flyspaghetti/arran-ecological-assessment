@@ -1,0 +1,13 @@
+﻿group,site,provenance,events
+birds_bats,North,Source Event Core,30
+birds_bats,South,Inferred from associated occurrences,1
+birds_bats,South,Source Event Core,35
+bog_water,North,Source Event Core,1
+bog_water,South,Source Event Core,17
+insects,North,Inferred from associated occurrences,8
+insects,North,Source Event Core,29
+insects,South,Source Event Core,40
+mammals,North,Source Event Core,6
+mammals,South,Source Event Core,3
+vegetation,North,Source Event Core,3
+vegetation,South,Source Event Core,6

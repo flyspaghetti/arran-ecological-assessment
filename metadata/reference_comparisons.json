@@ -1,0 +1,195 @@
+[
+  {
+    "actual": "cleaned/insect_events.csv",
+    "reference": "insect_events.csv",
+    "keys": [
+      "event_id"
+    ],
+    "columns": [
+      "event_id",
+      "site",
+      "habitat",
+      "protocol",
+      "caught_total",
+      "caught_ticks",
+      "caught_other"
+    ]
+  },
+  {
+    "actual": "cleaned/water_sites.csv",
+    "reference": "water_sites.csv",
+    "keys": [
+      "event_id"
+    ],
+    "columns": [
+      "event_id",
+      "site",
+      "protocol",
+      "recorded_catch",
+      "latitude",
+      "longitude"
+    ]
+  },
+  {
+    "actual": "cleaned/bird_bat_events.csv",
+    "reference": "bird_bat_events.csv",
+    "keys": [
+      "event_id"
+    ],
+    "columns": [
+      "event_id",
+      "site",
+      "protocol",
+      "positive_taxon_labels"
+    ]
+  },
+  {
+    "actual": "tables/phase1_record_positions.csv",
+    "reference": "phase1_record_positions.csv",
+    "keys": [
+      "site",
+      "easting",
+      "northing"
+    ],
+    "columns": [
+      "site",
+      "latitude",
+      "longitude",
+      "easting",
+      "northing",
+      "category",
+      "source_record_ids",
+      "source_codes",
+      "inside_named_parcel"
+    ]
+  },
+  {
+    "actual": "tables/target_note_registry.csv",
+    "reference": "target_note_registry.csv",
+    "keys": [
+      "target_note_id"
+    ],
+    "columns": [
+      "target_note_id",
+      "site",
+      "latitude",
+      "longitude",
+      "easting",
+      "northing",
+      "note",
+      "source_record_ids",
+      "shown_on_figure"
+    ]
+  },
+  {
+    "actual": "tables/parcel_designation_intersections.csv",
+    "reference": "parcel_designation_intersections.csv",
+    "keys": [
+      "site",
+      "layer",
+      "category"
+    ],
+    "columns": [
+      "site",
+      "parcel_area_ha",
+      "layer",
+      "category",
+      "intersection_ha",
+      "intersection_percent",
+      "minimum_distance_m",
+      "interpretation"
+    ]
+  },
+  {
+    "actual": "analysis/site_comparison/tables/host_links_within_candidate_parcels.csv",
+    "reference": "host_links_within_candidate_parcels.csv",
+    "keys": [
+      "moth_label",
+      "plant_record_id",
+      "host_source",
+      "host_source_row"
+    ],
+    "columns": [
+      "moth_label",
+      "trap_event",
+      "site",
+      "trap_record_id",
+      "trap_source_row",
+      "plant_record_id",
+      "plant_label",
+      "plant_group",
+      "plant_source_file",
+      "plant_source_sheet",
+      "plant_source_row",
+      "plant_location",
+      "latitude",
+      "longitude",
+      "field_habitat",
+      "plant_dafor",
+      "match_level",
+      "published_host_label",
+      "host_source",
+      "host_source_doi",
+      "host_source_row",
+      "host_source_file",
+      "original_reference",
+      "record_id",
+      "inside_named_parcel"
+    ]
+  },
+  {
+    "actual": "analysis/management/tables/pressure_resource_positions.csv",
+    "reference": "pressure_resource_positions.csv",
+    "keys": [
+      "site",
+      "latitude",
+      "longitude"
+    ],
+    "columns": [
+      "pressure_position_id",
+      "site",
+      "latitude",
+      "longitude",
+      "location_labels",
+      "identification",
+      "rhododendron_record_ids",
+      "rhododendron_dafor",
+      "note_record_ids",
+      "field_habitats",
+      "co_recorded_native_woody_taxa",
+      "candidate_host_plant_taxa",
+      "candidate_moth_labels",
+      "exact_coordinate_water_events",
+      "source_mapped_units",
+      "all_local_plant_record_ids",
+      "interpretation"
+    ]
+  },
+  {
+    "actual": "analysis/management/tables/south_map_unit_review.csv",
+    "reference": "south_map_unit_review.csv",
+    "keys": [
+      "unit_id"
+    ],
+    "columns": [
+      "unit_id",
+      "source_label",
+      "phase1_crosswalk",
+      "source",
+      "source_layer",
+      "source_fill_rgb",
+      "original_render_opacity",
+      "original_path_recovery",
+      "validation_status",
+      "source_geometry_ha",
+      "within_parcel_ha",
+      "field_record_rows",
+      "field_positions",
+      "field_code_counts",
+      "field_code_position_counts",
+      "area_use",
+      "review_status",
+      "review_action"
+    ]
+  }
+]
