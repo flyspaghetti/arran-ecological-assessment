@@ -199,8 +199,8 @@
     },
     {
       "path": "metadata/input_manifest.csv",
-      "bytes": 7684,
-      "sha256": "8c507c14e6ef77e1f7baf2322fbdf213742b972ef2f718e6525657272a20ddba"
+      "bytes": 7619,
+      "sha256": "e6d2bbe73ad1a480d3a6a3a266e2ded1365e96e7ffddef35695e53bc803d4c83"
     },
     {
       "path": "metadata/nbn_retrieval_manifest.json",
@@ -214,8 +214,8 @@
     },
     {
       "path": "metadata/report_output_index.csv",
-      "bytes": 653,
-      "sha256": "96e933654dfeec70450dd6566dde82cec2cb5fa3fb1bd6dc39d4a3c7c496b6b8"
+      "bytes": 647,
+      "sha256": "7d90dd6a59baf879dfbb7abb44458e901ce27d6588d69e5514dc400deea791d8"
     },
     {
       "path": "metadata/report_references.json",
@@ -224,8 +224,8 @@
     },
     {
       "path": "metadata/source_register.csv",
-      "bytes": 3218,
-      "sha256": "96ef2ca04765e02a2964241348894adeacce3185319b1cebbfd63e8d2e8aa517"
+      "bytes": 3205,
+      "sha256": "39def745a383aefa4b4c53cc61bb2e57cff233e85782226615684a9e567548bc"
     },
     {
       "path": "report_figures/R01_insect_sampling_and_ticks.pdf",
